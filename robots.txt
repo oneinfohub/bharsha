@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sovrenmoltar-arch.github.io/bharsha/sitemap.xml
